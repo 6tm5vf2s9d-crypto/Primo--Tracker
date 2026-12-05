@@ -1,9 +1,0 @@
-{
-  "name": "Primo Tracker",
-  "short_name": "Primo Tracker",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#f4f6f4",
-  "theme_color": "#173d2b",
-  "icons": []
-}
